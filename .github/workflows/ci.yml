@@ -15,7 +15,8 @@ jobs:
   # references/*.md are deliberately excluded: they are catalogs OF slop and
   # score 100 by design.
   self-scan:
-    runs-on: ubuntu-latest
+    # Pinned: Python 3.8 (our documented minimum) is not provided for ubuntu-latest (26.04).
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     strategy:
       matrix:
